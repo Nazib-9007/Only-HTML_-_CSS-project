@@ -1,0 +1,239 @@
+@media screen and (max-width: 1200px) {
+  .working_banner {
+    flex-direction: column;
+    text-align: center;
+  }
+  .head h3 {
+    margin: 50px auto 20px auto;
+  }
+  .description p {
+    margin: 25px auto 20px auto;
+  }
+  .discuss_button button {
+    margin: 25px 25% auto 25%;
+  }
+  .video_section {
+    width: 75%;
+    margin: 10px auto 100px auto;
+  }
+  .box {
+    display: block;
+    margin: auto 35%;
+  }
+}
+@media screen and (max-width: 900px) {
+  .box {
+    display: block;
+    margin: auto 30%;
+  }
+  .navigation {
+    padding: 20px 60px;
+  }
+  .video_section {
+    width: 85%;
+    margin: 10px auto 100px auto;
+  }
+  footer {
+    display: block;
+    text-align: center;
+  }
+  .image_footer img {
+    margin: 25px 20px 15px 20px;
+  }
+  footer h3 {
+    margin-top: 10px;
+  }
+}
+@media screen and (max-width: 760px) {
+  .banner {
+    padding: 25px;
+  }
+  .heading h1 {
+    font-size: 25px;
+  }
+  .video_section {
+    width: 90%;
+    margin: 10px auto 100px auto;
+  }
+  .video_section iframe {
+    height: 300px;
+  }
+  .box {
+    display: block;
+    margin: auto 25%;
+  }
+  .working_banner {
+    padding: 25px;
+  }
+  .head h3 {
+    font-size: 25px;
+  }
+}
+@media screen and (max-width: 576px) {
+  .navigation {
+    flex-direction: column;
+    align-items: center;
+  }
+  .navigation h1 {
+    margin: auto auto 15px auto;
+  }
+  .heading1 {
+    font-size: 30px;
+  }
+  .working_banner {
+    padding: 15px;
+  }
+  .discuss_button button {
+    float: none;
+    margin: 15px auto;
+  }
+  .img img {
+    width: 220px;
+  }
+  .header_part h2 {
+    font-size: 30px;
+  }
+  .skill_heading h2 {
+    font-size: 30px;
+  }
+  footer h3 {
+    font-size: 18px;
+    margin: 5px auto 0px auto;
+  }
+  .box {
+    display: block;
+    margin: auto 25%;
+  }
+  .box1,
+  .box2,
+  .box3 {
+    width: 200px;
+  }
+  .image_footer img {
+    margin: 20px auto 5px auto;
+  }
+}
+@media screen and (max-width: 410px) {
+  .navigation {
+    flex-direction: column;
+    align-items: center;
+  }
+  .navigation h1 {
+    font-size: 30px;
+  }
+  .navigation button {
+    width: 150px;
+    font-size: 12px;
+  }
+  .banner {
+    text-align: center;
+    width: 220px;
+    padding: 15px;
+  }
+  .image img {
+    width: 120px;
+  }
+  .heading h1 {
+    font-size: 15px;
+  }
+  .describe p {
+    font-size: 12px;
+  }
+  .button button {
+    width: 150px;
+    font-size: 12px;
+  }
+  .heading1 {
+    font-size: 25px;
+    display: inline;
+    text-align: center;
+  }
+  p {
+    font-size: 20px;
+  }
+  .working_banner {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 220px;
+    margin: auto;
+    padding: 25px;
+  }
+  .head h3 {
+    font-size: 18px;
+  }
+  .description p {
+    font-size: 15px;
+  }
+  .discuss_button button {
+    width: 150px;
+    font-size: 12px;
+  }
+  .img {
+    width: 220px;
+  }
+  .img img {
+    width: 180px;
+    display: inline;
+    margin: 15px 10px;
+  }
+  .header_part h2 {
+    font-size: 25px;
+    margin: 50px auto 30px auto;
+  }
+  .describe_inspiration p {
+    font-size: 15px;
+  }
+  .video_section {
+    width: 90%;
+    margin: auto 25px auto 25px;
+  }
+  .video_section iframe {
+    height: 150px;
+  }
+  .skill_heading h2{
+    font-size: 25px;
+    margin: 50px auto 10px auto;
+  }
+  .skill_pera p{
+    font-size: 15px;
+    padding: 25px;
+  }
+  .box1,
+  .box2,
+  .box3 {
+    width: 150px;
+  }
+  .img_box1 img{
+    width: 50px;
+  }
+  .box{
+    display: block;
+    margin: auto 22%;
+  }
+  .box1 h2{
+    font-size: 15px;
+  }
+  .box2 h2{
+    font-size: 15px;
+  }
+  .box3 h2{
+    font-size: 15px;
+  }
+  .box1 a{
+    font-size: 12px;
+  }
+  .box2 a{
+    font-size: 12px;
+  }
+  .box3 a{
+    font-size: 12px;
+  }
+  footer h3{
+    font-size: 12px;
+  }
+  .image_footer img{
+    width: 25px;
+    margin-bottom: -10px;
+  }
+}

@@ -1,0 +1,400 @@
+* {
+  margin: 0;
+  padding: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+body {
+  min-height: 100vh;
+  background: linear-gradient(#15142e, #b8b8b886);
+}
+.navigation {
+  display: flex;
+  justify-content: space-between;
+  margin: 45px 60px 60px 60px;
+  position: sticky;
+  top: 15px;
+}
+.navigation h1 {
+  font-size: 35px;
+  font-weight: bold;
+  cursor: pointer;
+  color: white;
+}
+.navigation span {
+  color: rgb(255, 168, 7);
+}
+.navigation button {
+  width: 250px;
+  padding: 20px 15px;
+  border: none;
+  border-radius: 10px;
+  font-size: 18px;
+  font-weight: bold;
+  background: linear-gradient(135deg, rgb(242, 168, 31), yellow);
+  box-shadow: 0px 5px 5px rgb(176, 176, 176);
+  cursor: pointer;
+}
+.navigation button:hover {
+  background: linear-gradient(180deg, rgb(255, 255, 94), rgb(248, 161, 0));
+  box-shadow: 0 0 20px rgb(255, 227, 127), 0 0 40px rgb(255, 196, 85);
+  color: white;
+  font-weight: bolder;
+  border: none;
+}
+.whole_section {
+  background-image: url("hero-bg.png");
+  border:1px solid white;
+  border-radius: 40px;
+  margin: 50px 100px 0px 100px;
+  padding: 10px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: rgb(25, 15, 47);
+}
+.text_image h1 {
+  font-size: 65px;
+  font-weight: bold;
+  color: white;
+}
+.text_image h1 span {
+  color: rgb(248, 125, 221);
+}
+.image {
+  width: 50%;
+}
+.image img {
+  width: 500px;
+}
+.text_image p {
+  font-size: 20px;
+  color: rgb(163, 163, 163);
+  margin: 20px auto 15px auto;
+}
+.color_btn {
+  width: 150px;
+  padding: 15px;
+  border: none;
+  color: white;
+  background-color: rgba(96, 41, 148, 0.334);
+  font-weight: bold;
+  border-radius: 50px;
+  margin: 50px 15px 15px 10px;
+  cursor: pointer;
+}
+.color_btn:hover {
+  background: rgb(232, 125, 246);
+  color: #111;
+  box-shadow: 0 0 20px rgb(228, 92, 240), 0 0 40px rgb(240, 128, 255);
+}
+.white_btn {
+  width: 150px;
+  padding: 15px;
+  border: none;
+  color: white;
+  background-color: rgb(93, 26, 113);
+  border-radius: 50px;
+  font-weight: bold;
+  cursor: pointer;
+  margin: 50px 15px 15px 10px;
+}
+.white_btn:hover {
+  background: rgb(232, 125, 246);
+  color: #111;
+  box-shadow: 0 0 20px rgb(228, 92, 240), 0 0 40px rgb(240, 128, 255);
+}
+.section {
+  text-align: center;
+  margin: 100px auto 60px auto;
+  gap: 30px;
+}
+.section h3 {
+  letter-spacing: 5px;
+  text-transform: uppercase;
+  color: rgb(248, 125, 221);
+  margin-bottom: 15px;
+}
+.section h1 {
+  font-size: 35px;
+  color:white
+}
+.box_section {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 90px 100px 20px 100px;
+}
+.box1, .box2, .box3 {
+  background-color: #2928419b;
+  border-radius: 25px;
+  padding: 80px 40px;
+  width: 300px;
+  border:1px solid white;
+}
+.box1 img, .box2 img, .box3 img {
+  width: 100px;
+  margin-bottom: 30px;
+}
+.box1 h2, .box2 h2, .box3 h2 {
+  font-weight: bold;
+  margin-bottom: 10px;
+  color: aliceblue;
+}
+.box1 p, .box2 p, .box3 p {
+  color: rgb(180, 180, 180);
+  font-size: 20px;
+}
+.explor {
+  text-align: center;
+  margin: 100px auto 60px auto;
+}
+.heading_part h3 {
+  font-size: 20px;
+  text-transform: uppercase;
+  color: rgb(255, 86, 255);
+  letter-spacing: 5px;
+  font-weight: bold;
+  margin: 15px auto 25px auto;
+}
+.explore_asia h1 {
+  font-size: 30px;
+  font-weight: bold;
+}
+.describe {
+  background-color: #22232d86;
+  border: 1px solid white;
+  margin: 50px 100px 25px 100px;
+  border-radius: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.image_part img {
+  width: 350px;
+  margin: auto 20px auto 30px;
+}
+.describe-part {
+  padding: 25px 15px;
+  text-align: left;
+  margin: 30px;
+}
+.describe-part h3 {
+  font-size: 30px;
+  margin-bottom: 20px;
+  color: white;
+}
+.imagee img {
+  width: 130px;
+  border-radius: 15px;
+  margin-bottom: 20px;
+}
+.explain p {
+  font-size: 20px;
+  color: rgb(173, 173, 173);
+  margin-bottom: 15px;
+  text-align: justify;
+}
+.btn button {
+  width: 150px;
+  padding: 15px;
+  border: none;
+  color: white;
+  background-color: rgb(36, 22, 49);
+  font-weight: bold;
+  border-radius: 50px;
+  cursor: pointer;
+  margin-top: 15px;
+  font-size: 15px;
+}
+.whole_section1 {
+  background-color: #22232d86;
+  border: 1px solid white;
+  margin: 90px 100px 20px 100px;
+  border-radius: 20px;
+  padding: 25px 25px 30px 25px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.text_image1 h3 {
+  font-size: 30px;
+  margin: 20px 30px 20px 30px;
+  color: white;
+}
+.text_image1 img {
+  width: 150px;
+  border-radius: 15px;
+  margin: 15px 30px 15px 30px;
+}
+.text_image1 p {
+  text-align: justify;
+  margin: 15px 30px 25px 30px;
+  font-size: 20px;
+  color: rgb(173, 173, 173);
+}
+.button_part button {
+  width: 150px;
+  padding: 15px;
+  border: none;
+  color: white;
+  background-color: rgb(36, 22, 49);
+  font-weight: bold;
+  border-radius: 50px;
+  cursor: pointer;
+  margin: auto 30px auto 30px;
+  font-size: 15px;
+}
+.image1 img {
+  width: 400px;
+  margin: auto 20px auto 20px;
+}
+.describe2 {
+  background-color: #22232d86;
+  margin: 90px 100px 25px 100px;
+  border-radius: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border: 1px solid white;
+}
+.image_part3 img {
+  width: 400px;
+  border-radius: 20px;
+  margin: auto 20px auto 30px;
+}
+.describe-part3 {
+  padding: 25px 15px;
+  text-align: left;
+  margin: 30px;
+}
+.describe-part3 h3 {
+  font-size: 30px;
+  margin-bottom: 20px;
+  color: white;
+}
+.imagee3 img {
+  width: 130px;
+  border: 1px solid;
+  border-radius: 15px;
+  margin-bottom: 20px;
+}
+.explain3 p {
+  font-size: 20px;
+  color: rgb(173, 173, 173);
+  margin-bottom: 15px;
+  text-align: justify;
+}
+.btn3 button {
+  width: 150px;
+  padding: 15px;
+  border: none;
+  color: white;
+  background-color: rgb(36, 22, 49);
+  font-weight: bold;
+  border-radius: 50px;
+  cursor: pointer;
+  font-size: 15px;
+  margin-top: 15px;
+}
+.head1 {
+  text-align: center;
+  margin: 100px auto 60px auto;
+}
+.head1 h3 {
+  font-size: 20px;
+  text-transform: uppercase;
+  color: rgb(255, 86, 255);
+  letter-spacing: 5px;
+  font-weight: bold;
+  margin: 10px auto 25px auto;
+}
+.head1 h1 {
+  font-size: 30px;
+  font-weight: bold;
+}
+.country_button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.country_button button {
+  width: 150px;
+  padding: 20px;
+  background-color: rgb(36, 22, 49);
+  border: none;
+  border-radius: 25px;
+  margin: 30px 30px 30px 30px;
+  cursor: pointer;
+  font-size: 20px;
+  color: white;
+}
+.expbtn {
+  text-align: center;
+  margin: 50px 30px 20px 30px;
+}
+.expbtn button {
+  width: 200px;
+  padding: 20px;
+  background-color: rgb(1, 0, 1);
+  border: none;
+  border-radius: 25px;
+  font-size: 20px;
+  cursor: pointer;
+  color: white;
+  font-weight: bold;
+  box-shadow: 0px 8px 8px rgb(0, 0, 0);
+}
+.expbtn button:hover {
+  background: linear-gradient(180deg, rgb(47, 53, 67), rgb(23, 8, 55));
+  box-shadow: 0 0 20px rgb(34, 52, 98), 0 0 40px rgb(27, 67, 148);
+  color: white;
+  font-weight: bolder;
+}
+.review_section {
+  margin: 80px auto 60px auto;
+  text-align: center;
+}
+.review_section h2 {
+  font-size: 20px;
+  text-transform: uppercase;
+  color: rgb(255, 86, 255);
+  letter-spacing: 5px;
+  font-weight: bold;
+  margin: 30px auto 30px auto;
+}
+.review_section h1 {
+  font-size: 30px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+.review_describe {
+  background-color: white;
+  margin: 25px 100px 25px 100px;
+  border-radius: 20px;
+  padding: 30px 30px 15px 30px;
+}
+.review_describe p {
+  font-size: 20px;
+  color: #aaaaaa;
+  text-align: justify;
+}
+.name h3,
+h4 {
+  text-align: center;
+  margin: 50px auto 20px auto;
+}
+.name h3 {
+  font-size: 20px;
+  color: #6b6b6b;
+}
+.name h4 {
+  font-size: 15px;
+  color: #6b6b6b;
+  margin: -5px auto 20px auto;
+}
+.im img {
+  float: right;
+  width: 250px;
+  margin: -60px 50px 20px 50px;
+}
